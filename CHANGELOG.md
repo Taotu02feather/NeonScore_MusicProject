@@ -34,6 +34,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning follo
   TH09_04 (City Pop). The previous three “東方連復段” placeholder examples were removed.
 - Corrected TH06_14: the Ch8 “arpeggio” segment in bars 22–29 is that section’s main melody —
   the user’s “東方連復段” — and is now a separate lead track with `crystalLead`, not a background arp.
+- Added a 36-bar **Hava Nagila / 让我们欢乐** template in A minor at 124 BPM: 6 tracks,
+  a soft-flute lead, warm pad, glass arp, analog bass and gated drums, plus `.nst`, JSON and MIDI.
 - VS Code extension for `.nst` syntax highlighting and snippets under `editors/vscode-nst/`.
 - Repository README, changelog, development log and security audit.
 

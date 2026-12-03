@@ -7,7 +7,11 @@ scores/
   README.md
   NST-FORMAT.md              ← .nst 文本谱完整语法（绝对定位 / 自动和弦）
   blank.nst                  ← 空白模板，用 VSCode / 记事本打开
-  library.js                 ← 示例谱库索引（当前为空，等待新的内置谱例）
+  hava-nagila.nst            ← Hava Nagila / 让我们欢乐 的 36 小节模板
+  hava-nagila-neonscore.json
+  hava-nagila.mid
+  hava-nagila-README.md      ← 旋律来源、结构与编辑说明
+  library.js                 ← 内置示例库索引（当前含 1 个 Hava Nagila 模板）
   local-library.js           ← 三个 LOCAL 东方全曲工程索引
   Touhou/
     th06_05-neonscore.json   ← 57 小节全曲
@@ -27,10 +31,11 @@ scores/
 ## 当前示例谱库
 
 原来的 3 个「東方連復段」占位示例已从示例库移除。  
-目前 **导入乐谱 → 示例谱库** 里只有 3 张 **LOCAL** 全曲卡：
+目前 **导入乐谱 → 示例谱库** 里有 4 张卡：1 张传统曲模板 + 3 张 LOCAL 东方全曲卡。
 
 | 示例 | 长度 | 说明 |
 | --- | --- | --- |
+| Hava Nagila · 让我们欢乐 | 36 小节 | 传统希伯来/以色列民歌；A 小调 124 BPM；长笛风主旋律、暖色铺底、玻璃琶音、模拟贝斯、门限鼓组；带 `.nst` 文本模板 |
 | TH06_05 おてんば恋娘（全曲） | 57 小节 | 主旋律为原曲 Ch3 电钢，Ch7 高音为副旋律 |
 | TH06_14 魔法少女達の百年祭（全曲） | 64 小节 | 原曲方波主音、弦乐、铜管、电钢、贝斯、鼓组；第 22–29 小节 Ch8 琶音段是主旋律「東方連復段」 |
 | TH09_04 フラワリングナイト（全曲） | 64 小节 | 原曲钢琴主旋律、弦乐、贝斯、琶音、鼓组 |
@@ -55,6 +60,8 @@ scores/
 浏览器的下载目录由浏览器控制，应用不能直接写入 `scores/output/`。渲染或导出完成后，把下载的文件移动到 `scores/output/` 即可。
 
 ## 示例版权
+
+`Hava Nagila / הבה נגילה / 让我们欢乐` 是传统希伯来/以色列民歌，旋律常被归于 Abraham Zvi Idelsohn（1918）；本工程是 NeonScore 的电子编曲模板，旋律属于传统/公有领域。
 
 `scores/Touhou/` 中的三首东方全曲工程来自用户提供的 `TouhouMid/` MIDI。原曲版权归 **ZUN / Team Shanghai Alice**，仅供本地个人学习与编辑，请勿再分发这些改编文件。
 

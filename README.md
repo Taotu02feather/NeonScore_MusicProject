@@ -21,7 +21,7 @@
 1. 双击 `打开 NEONSCORE.bat` 或 `index.html`。
 2. 默认会载入 `NEON DREAM` 示例。按 **空格** 播放。
 3. 点顶部 **导入乐谱**：
-   - 选择示例（目前是 3 个 LOCAL 东方全曲工程；新的内置谱例等素材到位后再补）；
+   - 选择示例（1 个 Hava Nagila / 让我们欢乐 模板 + 3 个 LOCAL 东方全曲工程）；
    - 或选择 `.nst`、`.txt`、`.mid`、`.musicxml`、`.mxl`、`.nsscore.json`。
 4. 在钢琴卷帘上点一下写音符，拖右边缘改长度，选中后按 `H` 自动配和弦。
 5. 右侧「音色」换乐器，「编曲」调织体，「一键编曲」重写伴奏。
@@ -109,6 +109,7 @@ NeonScore_MusicProject/          ← git 仓库根目录
   js/                    # 乐理、音色、合成器、导入器、编辑器
   scores/                # 乐谱输入输出 + 示例谱库 + 格式文档
     NST-FORMAT.md
+    hava-nagila.nst     # Hava Nagila / 让我们欢乐 模板
     library.js
     local-library.js
     Touhou/              # 3 个东方全曲工程
@@ -129,6 +130,9 @@ NeonScore_MusicProject/          ← git 仓库根目录
 
 # 重新生成三个东方全曲工程与 LOCAL 示例
 node tools/build-touhou-edit.js
+
+# 重新生成 Hava Nagila 模板与内置示例
+node tools/build-hava-nagila.js
 ```
 
 - 本项目没有运行时 npm 依赖，不需要 `npm install`。
@@ -138,7 +142,8 @@ node tools/build-touhou-edit.js
 
 ## 示例与版权
 
-- 示例谱库目前保留 3 个 LOCAL 东方全曲工程；原来的 3 个「東方連復段」占位示例已移除，后续会换成新的东方曲目。
+- 示例谱库目前有 1 个传统曲模板（Hava Nagila / 让我们欢乐）和 3 个 LOCAL 东方全曲工程；原来的 3 个「東方連復段」占位示例已移除。
+- `Hava Nagila` 是传统希伯来/以色列民歌，旋律常被归于 Abraham Zvi Idelsohn（1918）；本模板是电子编曲。参考 [ABC 记谱](https://abcnotation.com/tunePage?a=trillian.mit.edu/~jc/music/abc/Contra/KC/KF_B/0018)。
 - `scores/Touhou/` 中的三首东方全曲工程（おてんば恋娘 / 魔法少女達の百年祭 / フラワリングナイト）来自用户提供的 `TouhouMid/` MIDI。原曲版权归 **ZUN / Team Shanghai Alice**，仅供本地个人学习与编辑，请勿再分发这些改编文件。
 - 代码以根目录 [`LICENSE`](LICENSE)（MIT）授权；东方原曲版权归 ZUN / Team Shanghai Alice。
 
@@ -160,7 +165,8 @@ node tools/build-touhou-edit.js
 ## 开发 / 重新生成示例
 
 ```powershell
-node tools/build-touhou-edit.js   # 三个东方全曲工程与 LOCAL 示例
+node tools/build-hava-nagila.js     # Hava Nagila 模板与内置示例
+node tools/build-touhou-edit.js     # 三个东方全曲工程与 LOCAL 示例
 ```
 
 无需 npm 安装。直接用浏览器打开 `index.html` 即可调试。
